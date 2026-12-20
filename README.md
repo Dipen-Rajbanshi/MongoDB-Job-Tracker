@@ -85,6 +85,10 @@ The `applications` collection stores job application information.
 | `application_date` | Date | Date of application |
 | `deadline` | Date | Application deadline |
 | `contact` | Object | Embedded contact information |
+| `contact.name` | String | Contact person's name |
+| `contact.email` | String | Contact person's email address |
+
+The `contact` field is an embedded document containing the contact person's name and email address.
 
 ## 5. Entity Relationship Diagram (ER Diagram)
 
